@@ -1,0 +1,34 @@
+[
+  {
+    "label": "Employee on managed laptop, MFA done, normal hours",
+    "user": "tareq",
+    "authenticated": true,
+    "mfa_passed": true,
+    "device_id": "laptop-tareq-01",
+    "device_healthy": true,
+    "country": "BD",
+    "hour": 10,
+    "resource": "email"
+  },
+  {
+    "label": "Personal phone, 2am, accessing admin console",
+    "user": "tareq",
+    "authenticated": true,
+    "mfa_passed": false,
+    "device_id": "personal-phone-xyz",
+    "country": "BD",
+    "hour": 2,
+    "resource": "admin-console"
+  },
+  {
+    "label": "Suspicious: failed attempts + unusual location",
+    "user": "tareq",
+    "authenticated": true,
+    "mfa_passed": false,
+    "device_id": "laptop-tareq-01",
+    "country": "FR",
+    "hour": 15,
+    "failed_attempts": 4,
+    "resource": "source-code-repo"
+  }
+]
